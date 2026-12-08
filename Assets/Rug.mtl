@@ -1,0 +1,13 @@
+# Blender 3.4.1 MTL File: '9G_Unit4.blend'
+# www.blender.org
+
+newmtl M_BaseColorPalette
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd C:/Users/Akimkhan/Documents/Game/3d model/textures/T_colorPalette2048.PNG
+map_Ns C:/Users/Akimkhan/Documents/Game/3d model/textures/T_colorPalette2048.PNG
+map_refl C:/Users/Akimkhan/Documents/Game/3d model/textures/T_colorPalette_METAL.PNG
